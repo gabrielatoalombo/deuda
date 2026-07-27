@@ -1,0 +1,13 @@
+==============================================================================
+             RESULTADOS DE REGRESIÓN EXPLORATORIA OLS (PANEL)                
+==============================================================================
+Variable Dependiente (Y): Riesgo País (EMBIG, puntos básicos)
+Variable Independiente (X): Deuda Pública Bruta (% del PIB)
+Número de observaciones (N): 42
+R-cuadrado (R^2): 0.2479
+------------------------------------------------------------------------------
+Coeficiente beta_1 (Deuda PIB): 18.5439 (SE: 5.1077, t: 3.6306)
+Intercepto beta_0:             -364.2584 (SE: 232.0231, t: -1.5699)
+------------------------------------------------------------------------------
+Nota: Estimación exploratoria descriptiva. No implica relación de causalidad.
+==============================================================================

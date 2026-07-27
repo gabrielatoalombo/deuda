@@ -1,0 +1,11 @@
+{
+  "retrieved_at_utc": "2026-07-27T20:38:21Z",
+  "source_id": "imf_weo_apr_2026",
+  "source_url": "https://data.imf.org/en/datasets/IMF.RES:WEO?indicator_id=NGDP_FY",
+  "dataset": "IMF.RES:WEO(9.0.0)",
+  "publication_date": "2026-04-14T13:00:00Z",
+  "file": "data/raw/dataset_2026-07-27T20_38_21.309429675Z_DEFAULT_INTEGRATION_IMF.RES_WEO_9.0.0.csv",
+  "bytes": 8464348,
+  "sha256": "EB2CFA088E5A168CC6593F5CF247DC426ED0246D2ABB0A5D2C2208FE4DF07855",
+  "provenance_note": "Archivo original colocado por el equipo humano tras la descarga desde el portal del FMI. Verificado por nombre, cabecera y metadatos del archivo; no ha sido transformado."
+}

@@ -1,0 +1,21 @@
+project:
+  title: "Análisis del contexto nacional y global"
+  institution: "Universidad Técnica de Cotopaxi"
+  program: "Economía"
+  course: "Análisis del Contexto Nacional y Global"
+  problem: "Deuda pública y riesgo país"
+  countries: ["Ecuador", "Colombia", "Perú", "Chile"]
+  period: {start: 2015, end: 2025}
+  frequency: "anual"
+  indicators:
+    - "Deuda pública bruta del gobierno general (% del PIB)"
+    - "Riesgo país (EMBI+ o medida homogénea equivalente, puntos básicos)"
+    - "Balance fiscal del gobierno general (% del PIB)"
+    - "Crecimiento real del PIB (variación anual, %)"
+    - "Inflación al consumidor (variación anual, %)"
+  github_url: "https://github.com/gabrielatoalombo/deuda.git"
+  vercel_url: ""
+governance:
+  human_approval_required: true
+  minimum_source_date: "2026-01-01"
+  prohibit_fabricated_data: true

@@ -1,0 +1,15 @@
+.env
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+node_modules/
+.next/
+out/
+.DS_Store
+Thumbs.db
+outputs/logs/*
+!outputs/logs/.gitkeep
+*.xlsx
+*.parquet

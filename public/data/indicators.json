@@ -1,0 +1,1528 @@
+[
+  {
+    "country": "Chile",
+    "year": 2015,
+    "indicator": "Balance fiscal (% del PIB)",
+    "value": -2.089,
+    "growth_pct": null
+  },
+  {
+    "country": "Chile",
+    "year": 2016,
+    "indicator": "Balance fiscal (% del PIB)",
+    "value": -2.661,
+    "growth_pct": -27.38
+  },
+  {
+    "country": "Chile",
+    "year": 2017,
+    "indicator": "Balance fiscal (% del PIB)",
+    "value": -2.628,
+    "growth_pct": 1.24
+  },
+  {
+    "country": "Chile",
+    "year": 2018,
+    "indicator": "Balance fiscal (% del PIB)",
+    "value": -1.482,
+    "growth_pct": 43.61
+  },
+  {
+    "country": "Chile",
+    "year": 2019,
+    "indicator": "Balance fiscal (% del PIB)",
+    "value": -2.731,
+    "growth_pct": -84.28
+  },
+  {
+    "country": "Chile",
+    "year": 2020,
+    "indicator": "Balance fiscal (% del PIB)",
+    "value": -7.095,
+    "growth_pct": -159.79
+  },
+  {
+    "country": "Chile",
+    "year": 2021,
+    "indicator": "Balance fiscal (% del PIB)",
+    "value": -7.525,
+    "growth_pct": -6.06
+  },
+  {
+    "country": "Chile",
+    "year": 2022,
+    "indicator": "Balance fiscal (% del PIB)",
+    "value": 1.36,
+    "growth_pct": 118.07
+  },
+  {
+    "country": "Chile",
+    "year": 2023,
+    "indicator": "Balance fiscal (% del PIB)",
+    "value": -2.274,
+    "growth_pct": -267.21
+  },
+  {
+    "country": "Chile",
+    "year": 2024,
+    "indicator": "Balance fiscal (% del PIB)",
+    "value": -2.815,
+    "growth_pct": -23.79
+  },
+  {
+    "country": "Chile",
+    "year": 2025,
+    "indicator": "Balance fiscal (% del PIB)",
+    "value": -2.782,
+    "growth_pct": 1.17
+  },
+  {
+    "country": "Colombia",
+    "year": 2015,
+    "indicator": "Balance fiscal (% del PIB)",
+    "value": -3.52,
+    "growth_pct": null
+  },
+  {
+    "country": "Colombia",
+    "year": 2016,
+    "indicator": "Balance fiscal (% del PIB)",
+    "value": -2.274,
+    "growth_pct": 35.4
+  },
+  {
+    "country": "Colombia",
+    "year": 2017,
+    "indicator": "Balance fiscal (% del PIB)",
+    "value": -2.496,
+    "growth_pct": -9.76
+  },
+  {
+    "country": "Colombia",
+    "year": 2018,
+    "indicator": "Balance fiscal (% del PIB)",
+    "value": -4.668,
+    "growth_pct": -87.02
+  },
+  {
+    "country": "Colombia",
+    "year": 2019,
+    "indicator": "Balance fiscal (% del PIB)",
+    "value": -3.482,
+    "growth_pct": 25.41
+  },
+  {
+    "country": "Colombia",
+    "year": 2020,
+    "indicator": "Balance fiscal (% del PIB)",
+    "value": -7.125,
+    "growth_pct": -104.62
+  },
+  {
+    "country": "Colombia",
+    "year": 2021,
+    "indicator": "Balance fiscal (% del PIB)",
+    "value": -7.276,
+    "growth_pct": -2.12
+  },
+  {
+    "country": "Colombia",
+    "year": 2022,
+    "indicator": "Balance fiscal (% del PIB)",
+    "value": -6.358,
+    "growth_pct": 12.62
+  },
+  {
+    "country": "Colombia",
+    "year": 2023,
+    "indicator": "Balance fiscal (% del PIB)",
+    "value": -2.92,
+    "growth_pct": 54.07
+  },
+  {
+    "country": "Colombia",
+    "year": 2024,
+    "indicator": "Balance fiscal (% del PIB)",
+    "value": -6.037,
+    "growth_pct": -106.75
+  },
+  {
+    "country": "Colombia",
+    "year": 2025,
+    "indicator": "Balance fiscal (% del PIB)",
+    "value": -5.747,
+    "growth_pct": 4.8
+  },
+  {
+    "country": "Ecuador",
+    "year": 2015,
+    "indicator": "Balance fiscal (% del PIB)",
+    "value": -6.866,
+    "growth_pct": null
+  },
+  {
+    "country": "Ecuador",
+    "year": 2016,
+    "indicator": "Balance fiscal (% del PIB)",
+    "value": -10.292,
+    "growth_pct": -49.9
+  },
+  {
+    "country": "Ecuador",
+    "year": 2017,
+    "indicator": "Balance fiscal (% del PIB)",
+    "value": -5.772,
+    "growth_pct": 43.92
+  },
+  {
+    "country": "Ecuador",
+    "year": 2018,
+    "indicator": "Balance fiscal (% del PIB)",
+    "value": -2.803,
+    "growth_pct": 51.44
+  },
+  {
+    "country": "Ecuador",
+    "year": 2019,
+    "indicator": "Balance fiscal (% del PIB)",
+    "value": -3.468,
+    "growth_pct": -23.72
+  },
+  {
+    "country": "Ecuador",
+    "year": 2020,
+    "indicator": "Balance fiscal (% del PIB)",
+    "value": -7.376,
+    "growth_pct": -112.69
+  },
+  {
+    "country": "Ecuador",
+    "year": 2021,
+    "indicator": "Balance fiscal (% del PIB)",
+    "value": -1.589,
+    "growth_pct": 78.46
+  },
+  {
+    "country": "Ecuador",
+    "year": 2022,
+    "indicator": "Balance fiscal (% del PIB)",
+    "value": 0.044,
+    "growth_pct": 102.77
+  },
+  {
+    "country": "Ecuador",
+    "year": 2023,
+    "indicator": "Balance fiscal (% del PIB)",
+    "value": -3.491,
+    "growth_pct": -8034.09
+  },
+  {
+    "country": "Ecuador",
+    "year": 2024,
+    "indicator": "Balance fiscal (% del PIB)",
+    "value": -1.285,
+    "growth_pct": 63.19
+  },
+  {
+    "country": "Ecuador",
+    "year": 2025,
+    "indicator": "Balance fiscal (% del PIB)",
+    "value": -2.881,
+    "growth_pct": -124.2
+  },
+  {
+    "country": "Perú",
+    "year": 2015,
+    "indicator": "Balance fiscal (% del PIB)",
+    "value": -2.02,
+    "growth_pct": null
+  },
+  {
+    "country": "Perú",
+    "year": 2016,
+    "indicator": "Balance fiscal (% del PIB)",
+    "value": -2.118,
+    "growth_pct": -4.85
+  },
+  {
+    "country": "Perú",
+    "year": 2017,
+    "indicator": "Balance fiscal (% del PIB)",
+    "value": -2.788,
+    "growth_pct": -31.63
+  },
+  {
+    "country": "Perú",
+    "year": 2018,
+    "indicator": "Balance fiscal (% del PIB)",
+    "value": -1.944,
+    "growth_pct": 30.27
+  },
+  {
+    "country": "Perú",
+    "year": 2019,
+    "indicator": "Balance fiscal (% del PIB)",
+    "value": -1.368,
+    "growth_pct": 29.63
+  },
+  {
+    "country": "Perú",
+    "year": 2020,
+    "indicator": "Balance fiscal (% del PIB)",
+    "value": -8.186,
+    "growth_pct": -498.39
+  },
+  {
+    "country": "Perú",
+    "year": 2021,
+    "indicator": "Balance fiscal (% del PIB)",
+    "value": -2.489,
+    "growth_pct": 69.59
+  },
+  {
+    "country": "Perú",
+    "year": 2022,
+    "indicator": "Balance fiscal (% del PIB)",
+    "value": -1.381,
+    "growth_pct": 44.52
+  },
+  {
+    "country": "Perú",
+    "year": 2023,
+    "indicator": "Balance fiscal (% del PIB)",
+    "value": -2.743,
+    "growth_pct": -98.62
+  },
+  {
+    "country": "Perú",
+    "year": 2024,
+    "indicator": "Balance fiscal (% del PIB)",
+    "value": -3.53,
+    "growth_pct": -28.69
+  },
+  {
+    "country": "Perú",
+    "year": 2025,
+    "indicator": "Balance fiscal (% del PIB)",
+    "value": -2.361,
+    "growth_pct": 33.12
+  },
+  {
+    "country": "Chile",
+    "year": 2015,
+    "indicator": "Crecimiento real del PIB (%)",
+    "value": 2.152,
+    "growth_pct": null
+  },
+  {
+    "country": "Chile",
+    "year": 2016,
+    "indicator": "Crecimiento real del PIB (%)",
+    "value": 1.753,
+    "growth_pct": -18.54
+  },
+  {
+    "country": "Chile",
+    "year": 2017,
+    "indicator": "Crecimiento real del PIB (%)",
+    "value": 1.358,
+    "growth_pct": -22.53
+  },
+  {
+    "country": "Chile",
+    "year": 2018,
+    "indicator": "Crecimiento real del PIB (%)",
+    "value": 3.99,
+    "growth_pct": 193.81
+  },
+  {
+    "country": "Chile",
+    "year": 2019,
+    "indicator": "Crecimiento real del PIB (%)",
+    "value": 0.634,
+    "growth_pct": -84.11
+  },
+  {
+    "country": "Chile",
+    "year": 2020,
+    "indicator": "Crecimiento real del PIB (%)",
+    "value": -6.143,
+    "growth_pct": -1068.93
+  },
+  {
+    "country": "Chile",
+    "year": 2021,
+    "indicator": "Crecimiento real del PIB (%)",
+    "value": 11.315,
+    "growth_pct": 284.19
+  },
+  {
+    "country": "Chile",
+    "year": 2022,
+    "indicator": "Crecimiento real del PIB (%)",
+    "value": 2.154,
+    "growth_pct": -80.96
+  },
+  {
+    "country": "Chile",
+    "year": 2023,
+    "indicator": "Crecimiento real del PIB (%)",
+    "value": 0.521,
+    "growth_pct": -75.81
+  },
+  {
+    "country": "Chile",
+    "year": 2024,
+    "indicator": "Crecimiento real del PIB (%)",
+    "value": 2.644,
+    "growth_pct": 407.49
+  },
+  {
+    "country": "Chile",
+    "year": 2025,
+    "indicator": "Crecimiento real del PIB (%)",
+    "value": 2.292,
+    "growth_pct": -13.31
+  },
+  {
+    "country": "Colombia",
+    "year": 2015,
+    "indicator": "Crecimiento real del PIB (%)",
+    "value": 2.956,
+    "growth_pct": null
+  },
+  {
+    "country": "Colombia",
+    "year": 2016,
+    "indicator": "Crecimiento real del PIB (%)",
+    "value": 2.087,
+    "growth_pct": -29.4
+  },
+  {
+    "country": "Colombia",
+    "year": 2017,
+    "indicator": "Crecimiento real del PIB (%)",
+    "value": 1.359,
+    "growth_pct": -34.88
+  },
+  {
+    "country": "Colombia",
+    "year": 2018,
+    "indicator": "Crecimiento real del PIB (%)",
+    "value": 2.564,
+    "growth_pct": 88.67
+  },
+  {
+    "country": "Colombia",
+    "year": 2019,
+    "indicator": "Crecimiento real del PIB (%)",
+    "value": 3.187,
+    "growth_pct": 24.3
+  },
+  {
+    "country": "Colombia",
+    "year": 2020,
+    "indicator": "Crecimiento real del PIB (%)",
+    "value": -7.186,
+    "growth_pct": -325.48
+  },
+  {
+    "country": "Colombia",
+    "year": 2021,
+    "indicator": "Crecimiento real del PIB (%)",
+    "value": 10.801,
+    "growth_pct": 250.31
+  },
+  {
+    "country": "Colombia",
+    "year": 2022,
+    "indicator": "Crecimiento real del PIB (%)",
+    "value": 7.328,
+    "growth_pct": -32.15
+  },
+  {
+    "country": "Colombia",
+    "year": 2023,
+    "indicator": "Crecimiento real del PIB (%)",
+    "value": 0.842,
+    "growth_pct": -88.51
+  },
+  {
+    "country": "Colombia",
+    "year": 2024,
+    "indicator": "Crecimiento real del PIB (%)",
+    "value": 1.493,
+    "growth_pct": 77.32
+  },
+  {
+    "country": "Colombia",
+    "year": 2025,
+    "indicator": "Crecimiento real del PIB (%)",
+    "value": 2.642,
+    "growth_pct": 76.96
+  },
+  {
+    "country": "Ecuador",
+    "year": 2015,
+    "indicator": "Crecimiento real del PIB (%)",
+    "value": 0.12,
+    "growth_pct": null
+  },
+  {
+    "country": "Ecuador",
+    "year": 2016,
+    "indicator": "Crecimiento real del PIB (%)",
+    "value": -0.688,
+    "growth_pct": -673.33
+  },
+  {
+    "country": "Ecuador",
+    "year": 2017,
+    "indicator": "Crecimiento real del PIB (%)",
+    "value": 5.97,
+    "growth_pct": 967.73
+  },
+  {
+    "country": "Ecuador",
+    "year": 2018,
+    "indicator": "Crecimiento real del PIB (%)",
+    "value": 1.044,
+    "growth_pct": -82.51
+  },
+  {
+    "country": "Ecuador",
+    "year": 2019,
+    "indicator": "Crecimiento real del PIB (%)",
+    "value": 0.165,
+    "growth_pct": -84.2
+  },
+  {
+    "country": "Ecuador",
+    "year": 2020,
+    "indicator": "Crecimiento real del PIB (%)",
+    "value": -9.245,
+    "growth_pct": -5703.03
+  },
+  {
+    "country": "Ecuador",
+    "year": 2021,
+    "indicator": "Crecimiento real del PIB (%)",
+    "value": 9.422,
+    "growth_pct": 201.91
+  },
+  {
+    "country": "Ecuador",
+    "year": 2022,
+    "indicator": "Crecimiento real del PIB (%)",
+    "value": 5.868,
+    "growth_pct": -37.72
+  },
+  {
+    "country": "Ecuador",
+    "year": 2023,
+    "indicator": "Crecimiento real del PIB (%)",
+    "value": 1.833,
+    "growth_pct": -68.76
+  },
+  {
+    "country": "Ecuador",
+    "year": 2024,
+    "indicator": "Crecimiento real del PIB (%)",
+    "value": -1.944,
+    "growth_pct": -206.06
+  },
+  {
+    "country": "Ecuador",
+    "year": 2025,
+    "indicator": "Crecimiento real del PIB (%)",
+    "value": 3.726,
+    "growth_pct": 291.67
+  },
+  {
+    "country": "Perú",
+    "year": 2015,
+    "indicator": "Crecimiento real del PIB (%)",
+    "value": 3.251,
+    "growth_pct": null
+  },
+  {
+    "country": "Perú",
+    "year": 2016,
+    "indicator": "Crecimiento real del PIB (%)",
+    "value": 3.954,
+    "growth_pct": 21.62
+  },
+  {
+    "country": "Perú",
+    "year": 2017,
+    "indicator": "Crecimiento real del PIB (%)",
+    "value": 2.519,
+    "growth_pct": -36.29
+  },
+  {
+    "country": "Perú",
+    "year": 2018,
+    "indicator": "Crecimiento real del PIB (%)",
+    "value": 3.969,
+    "growth_pct": 57.56
+  },
+  {
+    "country": "Perú",
+    "year": 2019,
+    "indicator": "Crecimiento real del PIB (%)",
+    "value": 2.24,
+    "growth_pct": -43.56
+  },
+  {
+    "country": "Perú",
+    "year": 2020,
+    "indicator": "Crecimiento real del PIB (%)",
+    "value": -10.938,
+    "growth_pct": -588.3
+  },
+  {
+    "country": "Perú",
+    "year": 2021,
+    "indicator": "Crecimiento real del PIB (%)",
+    "value": 13.421,
+    "growth_pct": 222.7
+  },
+  {
+    "country": "Perú",
+    "year": 2022,
+    "indicator": "Crecimiento real del PIB (%)",
+    "value": 2.819,
+    "growth_pct": -79.0
+  },
+  {
+    "country": "Perú",
+    "year": 2023,
+    "indicator": "Crecimiento real del PIB (%)",
+    "value": -0.35,
+    "growth_pct": -112.42
+  },
+  {
+    "country": "Perú",
+    "year": 2024,
+    "indicator": "Crecimiento real del PIB (%)",
+    "value": 3.514,
+    "growth_pct": 1104.0
+  },
+  {
+    "country": "Perú",
+    "year": 2025,
+    "indicator": "Crecimiento real del PIB (%)",
+    "value": 3.439,
+    "growth_pct": -2.13
+  },
+  {
+    "country": "Chile",
+    "year": 2015,
+    "indicator": "Deuda pública bruta (% del PIB)",
+    "value": 17.375,
+    "growth_pct": null
+  },
+  {
+    "country": "Chile",
+    "year": 2016,
+    "indicator": "Deuda pública bruta (% del PIB)",
+    "value": 21.101,
+    "growth_pct": 21.44
+  },
+  {
+    "country": "Chile",
+    "year": 2017,
+    "indicator": "Deuda pública bruta (% del PIB)",
+    "value": 23.652,
+    "growth_pct": 12.09
+  },
+  {
+    "country": "Chile",
+    "year": 2018,
+    "indicator": "Deuda pública bruta (% del PIB)",
+    "value": 25.798,
+    "growth_pct": 9.07
+  },
+  {
+    "country": "Chile",
+    "year": 2019,
+    "indicator": "Deuda pública bruta (% del PIB)",
+    "value": 28.33,
+    "growth_pct": 9.81
+  },
+  {
+    "country": "Chile",
+    "year": 2020,
+    "indicator": "Deuda pública bruta (% del PIB)",
+    "value": 32.38,
+    "growth_pct": 14.3
+  },
+  {
+    "country": "Chile",
+    "year": 2021,
+    "indicator": "Deuda pública bruta (% del PIB)",
+    "value": 36.448,
+    "growth_pct": 12.56
+  },
+  {
+    "country": "Chile",
+    "year": 2022,
+    "indicator": "Deuda pública bruta (% del PIB)",
+    "value": 37.907,
+    "growth_pct": 4.0
+  },
+  {
+    "country": "Chile",
+    "year": 2023,
+    "indicator": "Deuda pública bruta (% del PIB)",
+    "value": 39.415,
+    "growth_pct": 3.98
+  },
+  {
+    "country": "Chile",
+    "year": 2024,
+    "indicator": "Deuda pública bruta (% del PIB)",
+    "value": 41.65,
+    "growth_pct": 5.67
+  },
+  {
+    "country": "Chile",
+    "year": 2025,
+    "indicator": "Deuda pública bruta (% del PIB)",
+    "value": 41.774,
+    "growth_pct": 0.3
+  },
+  {
+    "country": "Colombia",
+    "year": 2015,
+    "indicator": "Deuda pública bruta (% del PIB)",
+    "value": 50.375,
+    "growth_pct": null
+  },
+  {
+    "country": "Colombia",
+    "year": 2016,
+    "indicator": "Deuda pública bruta (% del PIB)",
+    "value": 49.904,
+    "growth_pct": -0.93
+  },
+  {
+    "country": "Colombia",
+    "year": 2017,
+    "indicator": "Deuda pública bruta (% del PIB)",
+    "value": 49.449,
+    "growth_pct": -0.91
+  },
+  {
+    "country": "Colombia",
+    "year": 2018,
+    "indicator": "Deuda pública bruta (% del PIB)",
+    "value": 51.761,
+    "growth_pct": 4.68
+  },
+  {
+    "country": "Colombia",
+    "year": 2019,
+    "indicator": "Deuda pública bruta (% del PIB)",
+    "value": 50.971,
+    "growth_pct": -1.53
+  },
+  {
+    "country": "Colombia",
+    "year": 2020,
+    "indicator": "Deuda pública bruta (% del PIB)",
+    "value": 65.274,
+    "growth_pct": 28.06
+  },
+  {
+    "country": "Colombia",
+    "year": 2021,
+    "indicator": "Deuda pública bruta (% del PIB)",
+    "value": 64.417,
+    "growth_pct": -1.31
+  },
+  {
+    "country": "Colombia",
+    "year": 2022,
+    "indicator": "Deuda pública bruta (% del PIB)",
+    "value": 61.3,
+    "growth_pct": -4.84
+  },
+  {
+    "country": "Colombia",
+    "year": 2023,
+    "indicator": "Deuda pública bruta (% del PIB)",
+    "value": 55.364,
+    "growth_pct": -9.68
+  },
+  {
+    "country": "Colombia",
+    "year": 2024,
+    "indicator": "Deuda pública bruta (% del PIB)",
+    "value": 61.008,
+    "growth_pct": 10.19
+  },
+  {
+    "country": "Colombia",
+    "year": 2025,
+    "indicator": "Deuda pública bruta (% del PIB)",
+    "value": 59.868,
+    "growth_pct": -1.87
+  },
+  {
+    "country": "Ecuador",
+    "year": 2015,
+    "indicator": "Deuda pública bruta (% del PIB)",
+    "value": 36.438,
+    "growth_pct": null
+  },
+  {
+    "country": "Ecuador",
+    "year": 2016,
+    "indicator": "Deuda pública bruta (% del PIB)",
+    "value": 46.066,
+    "growth_pct": 26.42
+  },
+  {
+    "country": "Ecuador",
+    "year": 2017,
+    "indicator": "Deuda pública bruta (% del PIB)",
+    "value": 47.391,
+    "growth_pct": 2.88
+  },
+  {
+    "country": "Ecuador",
+    "year": 2018,
+    "indicator": "Deuda pública bruta (% del PIB)",
+    "value": 49.505,
+    "growth_pct": 4.46
+  },
+  {
+    "country": "Ecuador",
+    "year": 2019,
+    "indicator": "Deuda pública bruta (% del PIB)",
+    "value": 52.064,
+    "growth_pct": 5.17
+  },
+  {
+    "country": "Ecuador",
+    "year": 2020,
+    "indicator": "Deuda pública bruta (% del PIB)",
+    "value": 63.551,
+    "growth_pct": 22.06
+  },
+  {
+    "country": "Ecuador",
+    "year": 2021,
+    "indicator": "Deuda pública bruta (% del PIB)",
+    "value": 61.756,
+    "growth_pct": -2.82
+  },
+  {
+    "country": "Ecuador",
+    "year": 2022,
+    "indicator": "Deuda pública bruta (% del PIB)",
+    "value": 57.203,
+    "growth_pct": -7.37
+  },
+  {
+    "country": "Ecuador",
+    "year": 2023,
+    "indicator": "Deuda pública bruta (% del PIB)",
+    "value": 54.491,
+    "growth_pct": -4.74
+  },
+  {
+    "country": "Ecuador",
+    "year": 2024,
+    "indicator": "Deuda pública bruta (% del PIB)",
+    "value": 54.134,
+    "growth_pct": -0.66
+  },
+  {
+    "country": "Ecuador",
+    "year": 2025,
+    "indicator": "Deuda pública bruta (% del PIB)",
+    "value": 54.416,
+    "growth_pct": 0.52
+  },
+  {
+    "country": "Perú",
+    "year": 2015,
+    "indicator": "Deuda pública bruta (% del PIB)",
+    "value": 23.689,
+    "growth_pct": null
+  },
+  {
+    "country": "Perú",
+    "year": 2016,
+    "indicator": "Deuda pública bruta (% del PIB)",
+    "value": 23.932,
+    "growth_pct": 1.03
+  },
+  {
+    "country": "Perú",
+    "year": 2017,
+    "indicator": "Deuda pública bruta (% del PIB)",
+    "value": 24.799,
+    "growth_pct": 3.62
+  },
+  {
+    "country": "Perú",
+    "year": 2018,
+    "indicator": "Deuda pública bruta (% del PIB)",
+    "value": 25.689,
+    "growth_pct": 3.59
+  },
+  {
+    "country": "Perú",
+    "year": 2019,
+    "indicator": "Deuda pública bruta (% del PIB)",
+    "value": 26.501,
+    "growth_pct": 3.16
+  },
+  {
+    "country": "Perú",
+    "year": 2020,
+    "indicator": "Deuda pública bruta (% del PIB)",
+    "value": 34.289,
+    "growth_pct": 29.39
+  },
+  {
+    "country": "Perú",
+    "year": 2021,
+    "indicator": "Deuda pública bruta (% del PIB)",
+    "value": 35.527,
+    "growth_pct": 3.61
+  },
+  {
+    "country": "Perú",
+    "year": 2022,
+    "indicator": "Deuda pública bruta (% del PIB)",
+    "value": 33.458,
+    "growth_pct": -5.82
+  },
+  {
+    "country": "Perú",
+    "year": 2023,
+    "indicator": "Deuda pública bruta (% del PIB)",
+    "value": 32.398,
+    "growth_pct": -3.17
+  },
+  {
+    "country": "Perú",
+    "year": 2024,
+    "indicator": "Deuda pública bruta (% del PIB)",
+    "value": 32.077,
+    "growth_pct": -0.99
+  },
+  {
+    "country": "Perú",
+    "year": 2025,
+    "indicator": "Deuda pública bruta (% del PIB)",
+    "value": 30.227,
+    "growth_pct": -5.77
+  },
+  {
+    "country": "Chile",
+    "year": 2015,
+    "indicator": "Inflación promedio del IPC (%)",
+    "value": 4.349,
+    "growth_pct": null
+  },
+  {
+    "country": "Chile",
+    "year": 2016,
+    "indicator": "Inflación promedio del IPC (%)",
+    "value": 3.787,
+    "growth_pct": -12.92
+  },
+  {
+    "country": "Chile",
+    "year": 2017,
+    "indicator": "Inflación promedio del IPC (%)",
+    "value": 2.182,
+    "growth_pct": -42.38
+  },
+  {
+    "country": "Chile",
+    "year": 2018,
+    "indicator": "Inflación promedio del IPC (%)",
+    "value": 2.319,
+    "growth_pct": 6.28
+  },
+  {
+    "country": "Chile",
+    "year": 2019,
+    "indicator": "Inflación promedio del IPC (%)",
+    "value": 2.254,
+    "growth_pct": -2.8
+  },
+  {
+    "country": "Chile",
+    "year": 2020,
+    "indicator": "Inflación promedio del IPC (%)",
+    "value": 3.045,
+    "growth_pct": 35.09
+  },
+  {
+    "country": "Chile",
+    "year": 2021,
+    "indicator": "Inflación promedio del IPC (%)",
+    "value": 4.525,
+    "growth_pct": 48.6
+  },
+  {
+    "country": "Chile",
+    "year": 2022,
+    "indicator": "Inflación promedio del IPC (%)",
+    "value": 11.644,
+    "growth_pct": 157.33
+  },
+  {
+    "country": "Chile",
+    "year": 2023,
+    "indicator": "Inflación promedio del IPC (%)",
+    "value": 7.582,
+    "growth_pct": -34.88
+  },
+  {
+    "country": "Chile",
+    "year": 2024,
+    "indicator": "Inflación promedio del IPC (%)",
+    "value": 3.927,
+    "growth_pct": -48.21
+  },
+  {
+    "country": "Chile",
+    "year": 2025,
+    "indicator": "Inflación promedio del IPC (%)",
+    "value": 4.212,
+    "growth_pct": 7.26
+  },
+  {
+    "country": "Colombia",
+    "year": 2015,
+    "indicator": "Inflación promedio del IPC (%)",
+    "value": 4.991,
+    "growth_pct": null
+  },
+  {
+    "country": "Colombia",
+    "year": 2016,
+    "indicator": "Inflación promedio del IPC (%)",
+    "value": 7.507,
+    "growth_pct": 50.41
+  },
+  {
+    "country": "Colombia",
+    "year": 2017,
+    "indicator": "Inflación promedio del IPC (%)",
+    "value": 4.311,
+    "growth_pct": -42.57
+  },
+  {
+    "country": "Colombia",
+    "year": 2018,
+    "indicator": "Inflación promedio del IPC (%)",
+    "value": 3.242,
+    "growth_pct": -24.8
+  },
+  {
+    "country": "Colombia",
+    "year": 2019,
+    "indicator": "Inflación promedio del IPC (%)",
+    "value": 3.523,
+    "growth_pct": 8.67
+  },
+  {
+    "country": "Colombia",
+    "year": 2020,
+    "indicator": "Inflación promedio del IPC (%)",
+    "value": 2.525,
+    "growth_pct": -28.33
+  },
+  {
+    "country": "Colombia",
+    "year": 2021,
+    "indicator": "Inflación promedio del IPC (%)",
+    "value": 3.505,
+    "growth_pct": 38.81
+  },
+  {
+    "country": "Colombia",
+    "year": 2022,
+    "indicator": "Inflación promedio del IPC (%)",
+    "value": 10.18,
+    "growth_pct": 190.44
+  },
+  {
+    "country": "Colombia",
+    "year": 2023,
+    "indicator": "Inflación promedio del IPC (%)",
+    "value": 11.73,
+    "growth_pct": 15.23
+  },
+  {
+    "country": "Colombia",
+    "year": 2024,
+    "indicator": "Inflación promedio del IPC (%)",
+    "value": 6.602,
+    "growth_pct": -43.72
+  },
+  {
+    "country": "Colombia",
+    "year": 2025,
+    "indicator": "Inflación promedio del IPC (%)",
+    "value": 5.143,
+    "growth_pct": -22.1
+  },
+  {
+    "country": "Ecuador",
+    "year": 2015,
+    "indicator": "Inflación promedio del IPC (%)",
+    "value": 3.966,
+    "growth_pct": null
+  },
+  {
+    "country": "Ecuador",
+    "year": 2016,
+    "indicator": "Inflación promedio del IPC (%)",
+    "value": 1.728,
+    "growth_pct": -56.43
+  },
+  {
+    "country": "Ecuador",
+    "year": 2017,
+    "indicator": "Inflación promedio del IPC (%)",
+    "value": 0.417,
+    "growth_pct": -75.87
+  },
+  {
+    "country": "Ecuador",
+    "year": 2018,
+    "indicator": "Inflación promedio del IPC (%)",
+    "value": -0.224,
+    "growth_pct": -153.72
+  },
+  {
+    "country": "Ecuador",
+    "year": 2019,
+    "indicator": "Inflación promedio del IPC (%)",
+    "value": 0.266,
+    "growth_pct": 218.75
+  },
+  {
+    "country": "Ecuador",
+    "year": 2020,
+    "indicator": "Inflación promedio del IPC (%)",
+    "value": -0.339,
+    "growth_pct": -227.44
+  },
+  {
+    "country": "Ecuador",
+    "year": 2021,
+    "indicator": "Inflación promedio del IPC (%)",
+    "value": 0.133,
+    "growth_pct": 139.23
+  },
+  {
+    "country": "Ecuador",
+    "year": 2022,
+    "indicator": "Inflación promedio del IPC (%)",
+    "value": 3.466,
+    "growth_pct": 2506.02
+  },
+  {
+    "country": "Ecuador",
+    "year": 2023,
+    "indicator": "Inflación promedio del IPC (%)",
+    "value": 2.216,
+    "growth_pct": -36.06
+  },
+  {
+    "country": "Ecuador",
+    "year": 2024,
+    "indicator": "Inflación promedio del IPC (%)",
+    "value": 1.547,
+    "growth_pct": -30.19
+  },
+  {
+    "country": "Ecuador",
+    "year": 2025,
+    "indicator": "Inflación promedio del IPC (%)",
+    "value": 0.711,
+    "growth_pct": -54.04
+  },
+  {
+    "country": "Perú",
+    "year": 2015,
+    "indicator": "Inflación promedio del IPC (%)",
+    "value": 3.548,
+    "growth_pct": null
+  },
+  {
+    "country": "Perú",
+    "year": 2016,
+    "indicator": "Inflación promedio del IPC (%)",
+    "value": 3.593,
+    "growth_pct": 1.27
+  },
+  {
+    "country": "Perú",
+    "year": 2017,
+    "indicator": "Inflación promedio del IPC (%)",
+    "value": 2.804,
+    "growth_pct": -21.96
+  },
+  {
+    "country": "Perú",
+    "year": 2018,
+    "indicator": "Inflación promedio del IPC (%)",
+    "value": 1.317,
+    "growth_pct": -53.03
+  },
+  {
+    "country": "Perú",
+    "year": 2019,
+    "indicator": "Inflación promedio del IPC (%)",
+    "value": 2.136,
+    "growth_pct": 62.19
+  },
+  {
+    "country": "Perú",
+    "year": 2020,
+    "indicator": "Inflación promedio del IPC (%)",
+    "value": 1.827,
+    "growth_pct": -14.47
+  },
+  {
+    "country": "Perú",
+    "year": 2021,
+    "indicator": "Inflación promedio del IPC (%)",
+    "value": 3.979,
+    "growth_pct": 117.79
+  },
+  {
+    "country": "Perú",
+    "year": 2022,
+    "indicator": "Inflación promedio del IPC (%)",
+    "value": 7.871,
+    "growth_pct": 97.81
+  },
+  {
+    "country": "Perú",
+    "year": 2023,
+    "indicator": "Inflación promedio del IPC (%)",
+    "value": 6.269,
+    "growth_pct": -20.35
+  },
+  {
+    "country": "Perú",
+    "year": 2024,
+    "indicator": "Inflación promedio del IPC (%)",
+    "value": 2.351,
+    "growth_pct": -62.5
+  },
+  {
+    "country": "Perú",
+    "year": 2025,
+    "indicator": "Inflación promedio del IPC (%)",
+    "value": 1.501,
+    "growth_pct": -36.15
+  },
+  {
+    "country": "Chile",
+    "year": 2017,
+    "indicator": "Riesgo país (EMBIG, puntos básicos)",
+    "value": 130.23,
+    "growth_pct": null
+  },
+  {
+    "country": "Chile",
+    "year": 2018,
+    "indicator": "Riesgo país (EMBIG, puntos básicos)",
+    "value": 132.81,
+    "growth_pct": 1.98
+  },
+  {
+    "country": "Chile",
+    "year": 2019,
+    "indicator": "Riesgo país (EMBIG, puntos básicos)",
+    "value": 136.3,
+    "growth_pct": 2.63
+  },
+  {
+    "country": "Chile",
+    "year": 2020,
+    "indicator": "Riesgo país (EMBIG, puntos básicos)",
+    "value": 196.96,
+    "growth_pct": 44.5
+  },
+  {
+    "country": "Chile",
+    "year": 2021,
+    "indicator": "Riesgo país (EMBIG, puntos básicos)",
+    "value": 140.82,
+    "growth_pct": -28.5
+  },
+  {
+    "country": "Chile",
+    "year": 2022,
+    "indicator": "Riesgo país (EMBIG, puntos básicos)",
+    "value": 177.84,
+    "growth_pct": 26.29
+  },
+  {
+    "country": "Chile",
+    "year": 2023,
+    "indicator": "Riesgo país (EMBIG, puntos básicos)",
+    "value": 140.13,
+    "growth_pct": -21.2
+  },
+  {
+    "country": "Chile",
+    "year": 2024,
+    "indicator": "Riesgo país (EMBIG, puntos básicos)",
+    "value": 125.04,
+    "growth_pct": -10.77
+  },
+  {
+    "country": "Chile",
+    "year": 2025,
+    "indicator": "Riesgo país (EMBIG, puntos básicos)",
+    "value": 112.95,
+    "growth_pct": -9.67
+  },
+  {
+    "country": "Colombia",
+    "year": 2015,
+    "indicator": "Riesgo país (EMBIG, puntos básicos)",
+    "value": 249.47,
+    "growth_pct": null
+  },
+  {
+    "country": "Colombia",
+    "year": 2016,
+    "indicator": "Riesgo país (EMBIG, puntos básicos)",
+    "value": 279.6,
+    "growth_pct": 12.08
+  },
+  {
+    "country": "Colombia",
+    "year": 2017,
+    "indicator": "Riesgo país (EMBIG, puntos básicos)",
+    "value": 193.95,
+    "growth_pct": -30.63
+  },
+  {
+    "country": "Colombia",
+    "year": 2018,
+    "indicator": "Riesgo país (EMBIG, puntos básicos)",
+    "value": 183.43,
+    "growth_pct": -5.42
+  },
+  {
+    "country": "Colombia",
+    "year": 2019,
+    "indicator": "Riesgo país (EMBIG, puntos básicos)",
+    "value": 183.75,
+    "growth_pct": 0.17
+  },
+  {
+    "country": "Colombia",
+    "year": 2020,
+    "indicator": "Riesgo país (EMBIG, puntos básicos)",
+    "value": 261.43,
+    "growth_pct": 42.27
+  },
+  {
+    "country": "Colombia",
+    "year": 2021,
+    "indicator": "Riesgo país (EMBIG, puntos básicos)",
+    "value": 261.3,
+    "growth_pct": -0.05
+  },
+  {
+    "country": "Colombia",
+    "year": 2022,
+    "indicator": "Riesgo país (EMBIG, puntos básicos)",
+    "value": 394.58,
+    "growth_pct": 51.01
+  },
+  {
+    "country": "Colombia",
+    "year": 2023,
+    "indicator": "Riesgo país (EMBIG, puntos básicos)",
+    "value": 357.62,
+    "growth_pct": -9.37
+  },
+  {
+    "country": "Colombia",
+    "year": 2024,
+    "indicator": "Riesgo país (EMBIG, puntos básicos)",
+    "value": 310.14,
+    "growth_pct": -13.28
+  },
+  {
+    "country": "Colombia",
+    "year": 2025,
+    "indicator": "Riesgo país (EMBIG, puntos básicos)",
+    "value": 311.57,
+    "growth_pct": 0.46
+  },
+  {
+    "country": "Ecuador",
+    "year": 2015,
+    "indicator": "Riesgo país (EMBIG, puntos básicos)",
+    "value": 995.16,
+    "growth_pct": null
+  },
+  {
+    "country": "Ecuador",
+    "year": 2016,
+    "indicator": "Riesgo país (EMBIG, puntos básicos)",
+    "value": 998.3,
+    "growth_pct": 0.32
+  },
+  {
+    "country": "Ecuador",
+    "year": 2017,
+    "indicator": "Riesgo país (EMBIG, puntos básicos)",
+    "value": 621.4,
+    "growth_pct": -37.75
+  },
+  {
+    "country": "Ecuador",
+    "year": 2018,
+    "indicator": "Riesgo país (EMBIG, puntos básicos)",
+    "value": 639.83,
+    "growth_pct": 2.97
+  },
+  {
+    "country": "Ecuador",
+    "year": 2019,
+    "indicator": "Riesgo país (EMBIG, puntos básicos)",
+    "value": 693.87,
+    "growth_pct": 8.45
+  },
+  {
+    "country": "Ecuador",
+    "year": 2020,
+    "indicator": "Riesgo país (EMBIG, puntos básicos)",
+    "value": 2371.91,
+    "growth_pct": 241.84
+  },
+  {
+    "country": "Ecuador",
+    "year": 2021,
+    "indicator": "Riesgo país (EMBIG, puntos básicos)",
+    "value": 912.96,
+    "growth_pct": -61.51
+  },
+  {
+    "country": "Ecuador",
+    "year": 2022,
+    "indicator": "Riesgo país (EMBIG, puntos básicos)",
+    "value": 1137.78,
+    "growth_pct": 24.63
+  },
+  {
+    "country": "Ecuador",
+    "year": 2023,
+    "indicator": "Riesgo país (EMBIG, puntos básicos)",
+    "value": 1774.72,
+    "growth_pct": 55.98
+  },
+  {
+    "country": "Ecuador",
+    "year": 2024,
+    "indicator": "Riesgo país (EMBIG, puntos básicos)",
+    "value": 1337.85,
+    "growth_pct": -24.62
+  },
+  {
+    "country": "Ecuador",
+    "year": 2025,
+    "indicator": "Riesgo país (EMBIG, puntos básicos)",
+    "value": 953.4,
+    "growth_pct": -28.74
+  },
+  {
+    "country": "Perú",
+    "year": 2015,
+    "indicator": "Riesgo país (EMBIG, puntos básicos)",
+    "value": 200.65,
+    "growth_pct": null
+  },
+  {
+    "country": "Perú",
+    "year": 2016,
+    "indicator": "Riesgo país (EMBIG, puntos básicos)",
+    "value": 199.9,
+    "growth_pct": -0.37
+  },
+  {
+    "country": "Perú",
+    "year": 2017,
+    "indicator": "Riesgo país (EMBIG, puntos básicos)",
+    "value": 145.04,
+    "growth_pct": -27.44
+  },
+  {
+    "country": "Perú",
+    "year": 2018,
+    "indicator": "Riesgo país (EMBIG, puntos básicos)",
+    "value": 147.22,
+    "growth_pct": 1.5
+  },
+  {
+    "country": "Perú",
+    "year": 2019,
+    "indicator": "Riesgo país (EMBIG, puntos básicos)",
+    "value": 128.67,
+    "growth_pct": -12.6
+  },
+  {
+    "country": "Perú",
+    "year": 2020,
+    "indicator": "Riesgo país (EMBIG, puntos básicos)",
+    "value": 173.44,
+    "growth_pct": 34.79
+  },
+  {
+    "country": "Perú",
+    "year": 2021,
+    "indicator": "Riesgo país (EMBIG, puntos básicos)",
+    "value": 165.37,
+    "growth_pct": -4.65
+  },
+  {
+    "country": "Perú",
+    "year": 2022,
+    "indicator": "Riesgo país (EMBIG, puntos básicos)",
+    "value": 208.85,
+    "growth_pct": 26.29
+  },
+  {
+    "country": "Perú",
+    "year": 2023,
+    "indicator": "Riesgo país (EMBIG, puntos básicos)",
+    "value": 183.86,
+    "growth_pct": -11.97
+  },
+  {
+    "country": "Perú",
+    "year": 2024,
+    "indicator": "Riesgo país (EMBIG, puntos básicos)",
+    "value": 159.0,
+    "growth_pct": -13.52
+  },
+  {
+    "country": "Perú",
+    "year": 2025,
+    "indicator": "Riesgo país (EMBIG, puntos básicos)",
+    "value": 145.21,
+    "growth_pct": -8.67
+  }
+]

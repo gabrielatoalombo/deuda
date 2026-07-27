@@ -1,0 +1,37 @@
+{
+  "retrieved_at_utc": "2026-07-27T20:55:21+00:00",
+  "project_period": {
+    "start": 2015,
+    "end": 2025
+  },
+  "files": [
+    {
+      "file": "data/raw/2026-07-27T205521Z/bcrp_embig_selected_countries/PN01134XM_embig_mensual_2015_2025.json",
+      "sha256": "d58df7fbd53215650ceb4603f49acc27274445f1124d804fb511a66b0576d8fd",
+      "bytes": 6975,
+      "source_id": "bcrp_embig_selected_countries",
+      "url": "https://estadisticas.bcrp.gob.pe/estadisticas/series/api/PN01134XM/json/2015-01/2025-12"
+    },
+    {
+      "file": "data/raw/2026-07-27T205521Z/bcrp_embig_selected_countries/PN01133XM_embig_mensual_2015_2025.json",
+      "sha256": "91fb8c2a17f2de5223ee74b91cb637222f8797c4d35bf0fac176c436e3de2c87",
+      "bytes": 6981,
+      "source_id": "bcrp_embig_selected_countries",
+      "url": "https://estadisticas.bcrp.gob.pe/estadisticas/series/api/PN01133XM/json/2015-01/2025-12"
+    },
+    {
+      "file": "data/raw/2026-07-27T205521Z/bcrp_embig_selected_countries/PN01129XM_embig_mensual_2015_2025.json",
+      "sha256": "ea30f50de13e3fb1edb0e89f5e329f79574a463bf00240a331f29e20c108e6d7",
+      "bytes": 6908,
+      "source_id": "bcrp_embig_selected_countries",
+      "url": "https://estadisticas.bcrp.gob.pe/estadisticas/series/api/PN01129XM/json/2015-01/2025-12"
+    },
+    {
+      "file": "data/raw/2026-07-27T205521Z/bcrp_embig_selected_countries/PN01132XM_embig_mensual_2015_2025.json",
+      "sha256": "6b1d4cc7e56b10a185ea973b5cd2c803a24ea66f20e0583f1b5f2236e4fa4db5",
+      "bytes": 5865,
+      "source_id": "bcrp_embig_selected_countries",
+      "url": "https://estadisticas.bcrp.gob.pe/estadisticas/series/api/PN01132XM/json/2015-01/2025-12"
+    }
+  ]
+}

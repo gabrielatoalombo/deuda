@@ -1,0 +1,3 @@
+parameter,coef,std_err,t_stat
+Intercepto (beta_0),-364.2584,232.0231,-1.5699
+Deuda pública (% PIB) (beta_1),18.5439,5.1077,3.6306

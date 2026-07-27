@@ -1,0 +1,219 @@
+country,year,indicator,value,growth_pct
+Chile,2015,Balance fiscal (% del PIB),-2.089,
+Chile,2016,Balance fiscal (% del PIB),-2.661,-27.38
+Chile,2017,Balance fiscal (% del PIB),-2.628,1.24
+Chile,2018,Balance fiscal (% del PIB),-1.482,43.61
+Chile,2019,Balance fiscal (% del PIB),-2.731,-84.28
+Chile,2020,Balance fiscal (% del PIB),-7.095,-159.79
+Chile,2021,Balance fiscal (% del PIB),-7.525,-6.06
+Chile,2022,Balance fiscal (% del PIB),1.36,118.07
+Chile,2023,Balance fiscal (% del PIB),-2.274,-267.21
+Chile,2024,Balance fiscal (% del PIB),-2.815,-23.79
+Chile,2025,Balance fiscal (% del PIB),-2.782,1.17
+Colombia,2015,Balance fiscal (% del PIB),-3.52,
+Colombia,2016,Balance fiscal (% del PIB),-2.274,35.4
+Colombia,2017,Balance fiscal (% del PIB),-2.496,-9.76
+Colombia,2018,Balance fiscal (% del PIB),-4.668,-87.02
+Colombia,2019,Balance fiscal (% del PIB),-3.482,25.41
+Colombia,2020,Balance fiscal (% del PIB),-7.125,-104.62
+Colombia,2021,Balance fiscal (% del PIB),-7.276,-2.12
+Colombia,2022,Balance fiscal (% del PIB),-6.358,12.62
+Colombia,2023,Balance fiscal (% del PIB),-2.92,54.07
+Colombia,2024,Balance fiscal (% del PIB),-6.037,-106.75
+Colombia,2025,Balance fiscal (% del PIB),-5.747,4.8
+Ecuador,2015,Balance fiscal (% del PIB),-6.866,
+Ecuador,2016,Balance fiscal (% del PIB),-10.292,-49.9
+Ecuador,2017,Balance fiscal (% del PIB),-5.772,43.92
+Ecuador,2018,Balance fiscal (% del PIB),-2.803,51.44
+Ecuador,2019,Balance fiscal (% del PIB),-3.468,-23.72
+Ecuador,2020,Balance fiscal (% del PIB),-7.376,-112.69
+Ecuador,2021,Balance fiscal (% del PIB),-1.589,78.46
+Ecuador,2022,Balance fiscal (% del PIB),0.044,102.77
+Ecuador,2023,Balance fiscal (% del PIB),-3.491,-8034.09
+Ecuador,2024,Balance fiscal (% del PIB),-1.285,63.19
+Ecuador,2025,Balance fiscal (% del PIB),-2.881,-124.2
+Perú,2015,Balance fiscal (% del PIB),-2.02,
+Perú,2016,Balance fiscal (% del PIB),-2.118,-4.85
+Perú,2017,Balance fiscal (% del PIB),-2.788,-31.63
+Perú,2018,Balance fiscal (% del PIB),-1.944,30.27
+Perú,2019,Balance fiscal (% del PIB),-1.368,29.63
+Perú,2020,Balance fiscal (% del PIB),-8.186,-498.39
+Perú,2021,Balance fiscal (% del PIB),-2.489,69.59
+Perú,2022,Balance fiscal (% del PIB),-1.381,44.52
+Perú,2023,Balance fiscal (% del PIB),-2.743,-98.62
+Perú,2024,Balance fiscal (% del PIB),-3.53,-28.69
+Perú,2025,Balance fiscal (% del PIB),-2.361,33.12
+Chile,2015,Crecimiento real del PIB (%),2.152,
+Chile,2016,Crecimiento real del PIB (%),1.753,-18.54
+Chile,2017,Crecimiento real del PIB (%),1.358,-22.53
+Chile,2018,Crecimiento real del PIB (%),3.99,193.81
+Chile,2019,Crecimiento real del PIB (%),0.634,-84.11
+Chile,2020,Crecimiento real del PIB (%),-6.143,-1068.93
+Chile,2021,Crecimiento real del PIB (%),11.315,284.19
+Chile,2022,Crecimiento real del PIB (%),2.154,-80.96
+Chile,2023,Crecimiento real del PIB (%),0.521,-75.81
+Chile,2024,Crecimiento real del PIB (%),2.644,407.49
+Chile,2025,Crecimiento real del PIB (%),2.292,-13.31
+Colombia,2015,Crecimiento real del PIB (%),2.956,
+Colombia,2016,Crecimiento real del PIB (%),2.087,-29.4
+Colombia,2017,Crecimiento real del PIB (%),1.359,-34.88
+Colombia,2018,Crecimiento real del PIB (%),2.564,88.67
+Colombia,2019,Crecimiento real del PIB (%),3.187,24.3
+Colombia,2020,Crecimiento real del PIB (%),-7.186,-325.48
+Colombia,2021,Crecimiento real del PIB (%),10.801,250.31
+Colombia,2022,Crecimiento real del PIB (%),7.328,-32.15
+Colombia,2023,Crecimiento real del PIB (%),0.842,-88.51
+Colombia,2024,Crecimiento real del PIB (%),1.493,77.32
+Colombia,2025,Crecimiento real del PIB (%),2.642,76.96
+Ecuador,2015,Crecimiento real del PIB (%),0.12,
+Ecuador,2016,Crecimiento real del PIB (%),-0.688,-673.33
+Ecuador,2017,Crecimiento real del PIB (%),5.97,967.73
+Ecuador,2018,Crecimiento real del PIB (%),1.044,-82.51
+Ecuador,2019,Crecimiento real del PIB (%),0.165,-84.2
+Ecuador,2020,Crecimiento real del PIB (%),-9.245,-5703.03
+Ecuador,2021,Crecimiento real del PIB (%),9.422,201.91
+Ecuador,2022,Crecimiento real del PIB (%),5.868,-37.72
+Ecuador,2023,Crecimiento real del PIB (%),1.833,-68.76
+Ecuador,2024,Crecimiento real del PIB (%),-1.944,-206.06
+Ecuador,2025,Crecimiento real del PIB (%),3.726,291.67
+Perú,2015,Crecimiento real del PIB (%),3.251,
+Perú,2016,Crecimiento real del PIB (%),3.954,21.62
+Perú,2017,Crecimiento real del PIB (%),2.519,-36.29
+Perú,2018,Crecimiento real del PIB (%),3.969,57.56
+Perú,2019,Crecimiento real del PIB (%),2.24,-43.56
+Perú,2020,Crecimiento real del PIB (%),-10.938,-588.3
+Perú,2021,Crecimiento real del PIB (%),13.421,222.7
+Perú,2022,Crecimiento real del PIB (%),2.819,-79.0
+Perú,2023,Crecimiento real del PIB (%),-0.35,-112.42
+Perú,2024,Crecimiento real del PIB (%),3.514,1104.0
+Perú,2025,Crecimiento real del PIB (%),3.439,-2.13
+Chile,2015,Deuda pública bruta (% del PIB),17.375,
+Chile,2016,Deuda pública bruta (% del PIB),21.101,21.44
+Chile,2017,Deuda pública bruta (% del PIB),23.652,12.09
+Chile,2018,Deuda pública bruta (% del PIB),25.798,9.07
+Chile,2019,Deuda pública bruta (% del PIB),28.33,9.81
+Chile,2020,Deuda pública bruta (% del PIB),32.38,14.3
+Chile,2021,Deuda pública bruta (% del PIB),36.448,12.56
+Chile,2022,Deuda pública bruta (% del PIB),37.907,4.0
+Chile,2023,Deuda pública bruta (% del PIB),39.415,3.98
+Chile,2024,Deuda pública bruta (% del PIB),41.65,5.67
+Chile,2025,Deuda pública bruta (% del PIB),41.774,0.3
+Colombia,2015,Deuda pública bruta (% del PIB),50.375,
+Colombia,2016,Deuda pública bruta (% del PIB),49.904,-0.93
+Colombia,2017,Deuda pública bruta (% del PIB),49.449,-0.91
+Colombia,2018,Deuda pública bruta (% del PIB),51.761,4.68
+Colombia,2019,Deuda pública bruta (% del PIB),50.971,-1.53
+Colombia,2020,Deuda pública bruta (% del PIB),65.274,28.06
+Colombia,2021,Deuda pública bruta (% del PIB),64.417,-1.31
+Colombia,2022,Deuda pública bruta (% del PIB),61.3,-4.84
+Colombia,2023,Deuda pública bruta (% del PIB),55.364,-9.68
+Colombia,2024,Deuda pública bruta (% del PIB),61.008,10.19
+Colombia,2025,Deuda pública bruta (% del PIB),59.868,-1.87
+Ecuador,2015,Deuda pública bruta (% del PIB),36.438,
+Ecuador,2016,Deuda pública bruta (% del PIB),46.066,26.42
+Ecuador,2017,Deuda pública bruta (% del PIB),47.391,2.88
+Ecuador,2018,Deuda pública bruta (% del PIB),49.505,4.46
+Ecuador,2019,Deuda pública bruta (% del PIB),52.064,5.17
+Ecuador,2020,Deuda pública bruta (% del PIB),63.551,22.06
+Ecuador,2021,Deuda pública bruta (% del PIB),61.756,-2.82
+Ecuador,2022,Deuda pública bruta (% del PIB),57.203,-7.37
+Ecuador,2023,Deuda pública bruta (% del PIB),54.491,-4.74
+Ecuador,2024,Deuda pública bruta (% del PIB),54.134,-0.66
+Ecuador,2025,Deuda pública bruta (% del PIB),54.416,0.52
+Perú,2015,Deuda pública bruta (% del PIB),23.689,
+Perú,2016,Deuda pública bruta (% del PIB),23.932,1.03
+Perú,2017,Deuda pública bruta (% del PIB),24.799,3.62
+Perú,2018,Deuda pública bruta (% del PIB),25.689,3.59
+Perú,2019,Deuda pública bruta (% del PIB),26.501,3.16
+Perú,2020,Deuda pública bruta (% del PIB),34.289,29.39
+Perú,2021,Deuda pública bruta (% del PIB),35.527,3.61
+Perú,2022,Deuda pública bruta (% del PIB),33.458,-5.82
+Perú,2023,Deuda pública bruta (% del PIB),32.398,-3.17
+Perú,2024,Deuda pública bruta (% del PIB),32.077,-0.99
+Perú,2025,Deuda pública bruta (% del PIB),30.227,-5.77
+Chile,2015,Inflación promedio del IPC (%),4.349,
+Chile,2016,Inflación promedio del IPC (%),3.787,-12.92
+Chile,2017,Inflación promedio del IPC (%),2.182,-42.38
+Chile,2018,Inflación promedio del IPC (%),2.319,6.28
+Chile,2019,Inflación promedio del IPC (%),2.254,-2.8
+Chile,2020,Inflación promedio del IPC (%),3.045,35.09
+Chile,2021,Inflación promedio del IPC (%),4.525,48.6
+Chile,2022,Inflación promedio del IPC (%),11.644,157.33
+Chile,2023,Inflación promedio del IPC (%),7.582,-34.88
+Chile,2024,Inflación promedio del IPC (%),3.927,-48.21
+Chile,2025,Inflación promedio del IPC (%),4.212,7.26
+Colombia,2015,Inflación promedio del IPC (%),4.991,
+Colombia,2016,Inflación promedio del IPC (%),7.507,50.41
+Colombia,2017,Inflación promedio del IPC (%),4.311,-42.57
+Colombia,2018,Inflación promedio del IPC (%),3.242,-24.8
+Colombia,2019,Inflación promedio del IPC (%),3.523,8.67
+Colombia,2020,Inflación promedio del IPC (%),2.525,-28.33
+Colombia,2021,Inflación promedio del IPC (%),3.505,38.81
+Colombia,2022,Inflación promedio del IPC (%),10.18,190.44
+Colombia,2023,Inflación promedio del IPC (%),11.73,15.23
+Colombia,2024,Inflación promedio del IPC (%),6.602,-43.72
+Colombia,2025,Inflación promedio del IPC (%),5.143,-22.1
+Ecuador,2015,Inflación promedio del IPC (%),3.966,
+Ecuador,2016,Inflación promedio del IPC (%),1.728,-56.43
+Ecuador,2017,Inflación promedio del IPC (%),0.417,-75.87
+Ecuador,2018,Inflación promedio del IPC (%),-0.224,-153.72
+Ecuador,2019,Inflación promedio del IPC (%),0.266,218.75
+Ecuador,2020,Inflación promedio del IPC (%),-0.339,-227.44
+Ecuador,2021,Inflación promedio del IPC (%),0.133,139.23
+Ecuador,2022,Inflación promedio del IPC (%),3.466,2506.02
+Ecuador,2023,Inflación promedio del IPC (%),2.216,-36.06
+Ecuador,2024,Inflación promedio del IPC (%),1.547,-30.19
+Ecuador,2025,Inflación promedio del IPC (%),0.711,-54.04
+Perú,2015,Inflación promedio del IPC (%),3.548,
+Perú,2016,Inflación promedio del IPC (%),3.593,1.27
+Perú,2017,Inflación promedio del IPC (%),2.804,-21.96
+Perú,2018,Inflación promedio del IPC (%),1.317,-53.03
+Perú,2019,Inflación promedio del IPC (%),2.136,62.19
+Perú,2020,Inflación promedio del IPC (%),1.827,-14.47
+Perú,2021,Inflación promedio del IPC (%),3.979,117.79
+Perú,2022,Inflación promedio del IPC (%),7.871,97.81
+Perú,2023,Inflación promedio del IPC (%),6.269,-20.35
+Perú,2024,Inflación promedio del IPC (%),2.351,-62.5
+Perú,2025,Inflación promedio del IPC (%),1.501,-36.15
+Chile,2017,"Riesgo país (EMBIG, puntos básicos)",130.23,
+Chile,2018,"Riesgo país (EMBIG, puntos básicos)",132.81,1.98
+Chile,2019,"Riesgo país (EMBIG, puntos básicos)",136.3,2.63
+Chile,2020,"Riesgo país (EMBIG, puntos básicos)",196.96,44.5
+Chile,2021,"Riesgo país (EMBIG, puntos básicos)",140.82,-28.5
+Chile,2022,"Riesgo país (EMBIG, puntos básicos)",177.84,26.29
+Chile,2023,"Riesgo país (EMBIG, puntos básicos)",140.13,-21.2
+Chile,2024,"Riesgo país (EMBIG, puntos básicos)",125.04,-10.77
+Chile,2025,"Riesgo país (EMBIG, puntos básicos)",112.95,-9.67
+Colombia,2015,"Riesgo país (EMBIG, puntos básicos)",249.47,
+Colombia,2016,"Riesgo país (EMBIG, puntos básicos)",279.6,12.08
+Colombia,2017,"Riesgo país (EMBIG, puntos básicos)",193.95,-30.63
+Colombia,2018,"Riesgo país (EMBIG, puntos básicos)",183.43,-5.42
+Colombia,2019,"Riesgo país (EMBIG, puntos básicos)",183.75,0.17
+Colombia,2020,"Riesgo país (EMBIG, puntos básicos)",261.43,42.27
+Colombia,2021,"Riesgo país (EMBIG, puntos básicos)",261.3,-0.05
+Colombia,2022,"Riesgo país (EMBIG, puntos básicos)",394.58,51.01
+Colombia,2023,"Riesgo país (EMBIG, puntos básicos)",357.62,-9.37
+Colombia,2024,"Riesgo país (EMBIG, puntos básicos)",310.14,-13.28
+Colombia,2025,"Riesgo país (EMBIG, puntos básicos)",311.57,0.46
+Ecuador,2015,"Riesgo país (EMBIG, puntos básicos)",995.16,
+Ecuador,2016,"Riesgo país (EMBIG, puntos básicos)",998.3,0.32
+Ecuador,2017,"Riesgo país (EMBIG, puntos básicos)",621.4,-37.75
+Ecuador,2018,"Riesgo país (EMBIG, puntos básicos)",639.83,2.97
+Ecuador,2019,"Riesgo país (EMBIG, puntos básicos)",693.87,8.45
+Ecuador,2020,"Riesgo país (EMBIG, puntos básicos)",2371.91,241.84
+Ecuador,2021,"Riesgo país (EMBIG, puntos básicos)",912.96,-61.51
+Ecuador,2022,"Riesgo país (EMBIG, puntos básicos)",1137.78,24.63
+Ecuador,2023,"Riesgo país (EMBIG, puntos básicos)",1774.72,55.98
+Ecuador,2024,"Riesgo país (EMBIG, puntos básicos)",1337.85,-24.62
+Ecuador,2025,"Riesgo país (EMBIG, puntos básicos)",953.4,-28.74
+Perú,2015,"Riesgo país (EMBIG, puntos básicos)",200.65,
+Perú,2016,"Riesgo país (EMBIG, puntos básicos)",199.9,-0.37
+Perú,2017,"Riesgo país (EMBIG, puntos básicos)",145.04,-27.44
+Perú,2018,"Riesgo país (EMBIG, puntos básicos)",147.22,1.5
+Perú,2019,"Riesgo país (EMBIG, puntos básicos)",128.67,-12.6
+Perú,2020,"Riesgo país (EMBIG, puntos básicos)",173.44,34.79
+Perú,2021,"Riesgo país (EMBIG, puntos básicos)",165.37,-4.65
+Perú,2022,"Riesgo país (EMBIG, puntos básicos)",208.85,26.29
+Perú,2023,"Riesgo país (EMBIG, puntos básicos)",183.86,-11.97
+Perú,2024,"Riesgo país (EMBIG, puntos básicos)",159.0,-13.52
+Perú,2025,"Riesgo país (EMBIG, puntos básicos)",145.21,-8.67

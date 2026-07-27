@@ -1,0 +1,14 @@
+[
+  {"country":"Ecuador","year":2022,"indicator":"Crecimiento del PIB","value":2.9},
+  {"country":"Ecuador","year":2023,"indicator":"Crecimiento del PIB","value":2.0},
+  {"country":"Ecuador","year":2024,"indicator":"Crecimiento del PIB","value":-2.0},
+  {"country":"Colombia","year":2022,"indicator":"Crecimiento del PIB","value":7.3},
+  {"country":"Colombia","year":2023,"indicator":"Crecimiento del PIB","value":0.7},
+  {"country":"Colombia","year":2024,"indicator":"Crecimiento del PIB","value":1.7},
+  {"country":"Perú","year":2022,"indicator":"Crecimiento del PIB","value":2.7},
+  {"country":"Perú","year":2023,"indicator":"Crecimiento del PIB","value":-0.6},
+  {"country":"Perú","year":2024,"indicator":"Crecimiento del PIB","value":3.3},
+  {"country":"Chile","year":2022,"indicator":"Crecimiento del PIB","value":2.1},
+  {"country":"Chile","year":2023,"indicator":"Crecimiento del PIB","value":0.2},
+  {"country":"Chile","year":2024,"indicator":"Crecimiento del PIB","value":2.6}
+]

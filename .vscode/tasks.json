@@ -1,0 +1,9 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {"label":"Proyecto: estado","type":"shell","command":"python scripts/project_cli.py status","problemMatcher":[]},
+    {"label":"Dashboard: desarrollo","type":"npm","script":"dev","isBackground":true,"problemMatcher":[]},
+    {"label":"Pruebas Python","type":"shell","command":"pytest","problemMatcher":[]},
+    {"label":"Informe PDF","type":"shell","command":"python scripts/generate_report.py","problemMatcher":[]}
+  ]
+}
